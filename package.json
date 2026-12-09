@@ -21,7 +21,7 @@
 		}
 	],
 	"devDependencies": {
-		"prettier": "3.10.1",
+		"prettier": "3.10.2",
 		"sass": "1.108.2",
 		"html-bundler-webpack-plugin": "4.24.1",
 		"webpack": "5.113.0",
