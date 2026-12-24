@@ -24,7 +24,7 @@
 		"prettier": "3.10.3",
 		"sass": "2.2.0",
 		"html-bundler-webpack-plugin": "4.24.1",
-		"webpack": "5.114.1",
+		"webpack": "5.114.2",
 		"webpack-cli": "7.3.3",
 		"handlebars": "4.7.10",
 		"handlebars-helpers": "0.10.0",
