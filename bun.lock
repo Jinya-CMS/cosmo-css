@@ -11,9 +11,9 @@
         "highlight.js": "11.13.0",
         "html-bundler-webpack-plugin": "4.24.1",
         "prettier": "3.10.3",
-        "sass-loader": "17.2.0",
         "sass": "2.2.0",
-        "webpack": "5.114.1",
+        "sass-loader": "17.2.0",
+        "webpack": "5.114.2",
         "webpack-cli": "7.3.3",
         "webpack-dev-server": "6.4.1",
       },
@@ -810,7 +810,7 @@
 
     "watchpack": ["watchpack@2.8.1", "", { "dependencies": { "graceful-fs": "^4.1.2" } }, "sha512-mZ6sbis7A4vftGDR/uoFvAveEMnang//rKk2WB0B34GtXt+p6yMS7lx23s7BozLpFRPlvHoLhjgI6CXns7w5Pg=="],
 
-    "webpack": ["webpack@5.114.1", "", { "dependencies": { "@types/estree": "^1.0.8", "@types/json-schema": "^7.0.15", "@webassemblyjs/ast": "^1.14.1", "@webassemblyjs/wasm-edit": "^1.14.1", "@webassemblyjs/wasm-parser": "^1.14.1", "browserslist": "^4.28.1", "chrome-trace-event": "^1.0.2", "enhanced-resolve": "^5.27.2", "events": "^3.2.0", "graceful-fs": "^4.2.11", "mime-db": "^1.54.0", "minimizer-webpack-plugin": "^5.16.1", "schema-utils": "^4.8.7", "tapable": "^2.3.5", "watchpack": "^2.6.4", "webpack-sources": "^3.8.0" }, "peerDependencies": { "webpack-cli": "*" }, "optionalPeers": ["webpack-cli"], "bin": { "webpack": "bin/webpack.js" } }, "sha512-4Qn2TjFK4qojchebykPuxbCMuivN1Ohzr7TtjfsnAsILgHoLBEhEXySI5TaHItJwJMpeyzXcMr889+tRVl5TSg=="],
+    "webpack": ["webpack@5.114.2", "", { "dependencies": { "@types/estree": "^1.0.8", "@types/json-schema": "^7.0.15", "@webassemblyjs/ast": "^1.14.1", "@webassemblyjs/wasm-edit": "^1.14.1", "@webassemblyjs/wasm-parser": "^1.14.1", "browserslist": "^4.28.1", "chrome-trace-event": "^1.0.2", "enhanced-resolve": "^5.27.2", "events": "^3.2.0", "graceful-fs": "^4.2.11", "mime-db": "^1.54.0", "minimizer-webpack-plugin": "^5.16.1", "schema-utils": "^4.8.7", "tapable": "^2.3.5", "watchpack": "^2.6.4", "webpack-sources": "^3.8.0" }, "peerDependencies": { "webpack-cli": "*" }, "optionalPeers": ["webpack-cli"], "bin": { "webpack": "bin/webpack.js" } }, "sha512-2AQAmMaht1vlg1IVmge7XN4NHKCLjSy4WxrvfmKRODUksGi/OpOJh8uHUzuGCLfk5dDdD5rYNwRIEt3vbXdsOA=="],
 
     "webpack-cli": ["webpack-cli@7.3.3", "", { "dependencies": { "@discoveryjs/json-ext": "^1.1.0", "commander": "^14.0.3", "envinfo": "^7.21.0", "interpret": "^3.1.1", "rechoir": "^1.0.0", "webpack-merge": "^6.0.1" }, "peerDependencies": { "@bomb.sh/tab": "^0.0.22 || ^0.0.23", "js-yaml": "^4.0.0 || ^5.0.0", "json5": "^2.2.3", "toml": "^3.0.0 || ^4.0.0 || ^5.0.0", "webpack": "^5.101.0", "webpack-bundle-analyzer": "^4.0.0 || ^5.0.0", "webpack-dev-server": "^5.0.0 || ^6.0.0" }, "optionalPeers": ["@bomb.sh/tab", "js-yaml", "json5", "toml", "webpack-bundle-analyzer", "webpack-dev-server"], "bin": { "webpack-cli": "bin/cli.js" } }, "sha512-oAceugsrptqM8+nPAfIh0MNBAbdm16PnH/+cOoLn1i9LZZU7jztYiqpcQm+ixlM/8lNCNtUPRdg9hYgLdwklsw=="],
 
